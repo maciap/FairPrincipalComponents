@@ -17,7 +17,7 @@ FairPrincipalComponents/
 ├── environment_mgSVs.yml     # Conda environment setup file. 
 ├── README.md                 # Project documentation. 
 ├── duality_gap_experiments.py          #  Script to reproduce the experiments monitoring duality gap.
-└── example_script_multigroupSVS.py           # Example script for our method.
+└── example_script.py           # Example script for our method.
 ├── two_groups_experiments.py          #  Script to reproduce the experiments with two groups.  
 └── multiple_groups_experiments.py           # Script to reproduce the experiments with more than two groups.
 └── fairsvslib.py           # Implementation of our method. 
