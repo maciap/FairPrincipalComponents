@@ -9,7 +9,7 @@ To get started:
 
 ## 📁 Repository Structure
 ```
-multigroupSVs-F716/
+FairPrincipalComponents/
 │
 ├── data_utils.py             # Custom data utilities. 
 ├── baseline_bicriteria.py    # Uses the code of Song et al. "On Socially Fair Low-Rank Approximation and Column Subset Selection" provided by the authors.
