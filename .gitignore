@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs of the experiments
+results/
+figures/
+
+# System files
+.DS_Store
+.~lock.*
+.vscode/
+.idea/
+
+# Solver licences
+mosek.lic
