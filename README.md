@@ -98,8 +98,8 @@ The results are stored in `results/` and the figures in `figures/`. Use `--metho
 | `adult` | sex | 21,790, 10,771 |
 | `compas` | sex | 619, 100 |
 | | age (three groups) | 241, 240, 238 |
-| `communities` | racial majority | 1,685, 309 |
-| | ethnicity (four groups) | 90, 1,571, 218, 115 |
+| `communities` | ethnicity-based | 1,685, 309 |
+| | ethnicity-based (four groups) | 90, 1,571, 218, 115 |
 | `recidivism` | sex | 1,923, 310 |
 
 Categorical features are one-hot encoded, and the columns of each group are standardized. The datasets are in [`data/`](data) and are loaded by [`fairpc/datasets.py`](fairpc/datasets.py).
